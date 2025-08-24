@@ -1,0 +1,8 @@
+/.venv/.env
+/.venv/bin/
+/.venv/lib/
+/.venv/include/
+/.venv/share/
+/.venv/pyvenv.cfg
+/.venv/Scripts/
+/.venv/etc/
